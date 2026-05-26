@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Contributing guide
+    url: https://github.com/abu-rayhan-alif/django-saas-kit/blob/main/CONTRIBUTING.md
+    about: Ticket flow (Jira → GitHub), dev setup, and PR checklist
+  - name: Security issues
+    url: https://github.com/abu-rayhan-alif/django-saas-kit/blob/main/SECURITY.md
+    about: Report vulnerabilities privately (label security — no public issue)
+  - name: GitHub Project board
+    url: https://github.com/abu-rayhan-alif/django-saas-kit/blob/main/docs/setup/github-project.md
+    about: Backlog / In Progress / In Review / Done columns
